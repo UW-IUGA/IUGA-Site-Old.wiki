@@ -1,5 +1,3 @@
-# Last Modified 3/16/2020
-
 Hopefully you can just follow the guide for modifying electonsData and know what's going on in the `components/_data/homePageData.ts` file. 
 
 # Modifying Officers
